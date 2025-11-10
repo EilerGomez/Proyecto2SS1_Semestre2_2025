@@ -1,0 +1,76 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, Arial, sans-serif;
+    margin: 0;
+    color: #222;
+}
+
+nav a {
+    text-decoration: none;
+    margin-right: 12px;
+}
+
+.page {
+    padding: 16px;
+}
+
+.page form {
+    display: grid;
+    gap: 8px;
+    max-width: 520px;
+}
+
+.page form .row {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+}
+
+.page form .col {
+    display: grid;
+    gap: 8px;
+    max-width: 640px;
+}
+
+input,
+select,
+textarea,
+button {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+button {
+    cursor: pointer;
+    background: #0ea5e9;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background: #0284c7;
+}
+
+.alert {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.tabla {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 12px;
+}
+
+.tabla th,
+.tabla td {
+    border: 1px solid #eee;
+    padding: 8px;
+    text-align: left;
+}
