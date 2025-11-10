@@ -18,7 +18,7 @@ export default [
     { path: "/login", element: <Login /> },
     { path: "/", element: <ProtectedRoute><Dashboard /></ProtectedRoute> },
     { path: "/usuarios", element: <ProtectedRoute roles={["ADMIN"]}><Usuarios /></ProtectedRoute> },
-    { path: "/desastres", element: <ProtectedRoute><Desastres /></ProtectedRoute> },
+    { path: "/desastres", element: <Desastres /> },
     { path: "/alertas", element: <ProtectedRoute roles={["PERIODISTA", "ADMIN"]}><AlertasModeracion /></ProtectedRoute> },
     { path: "/comentariosNoPublicos", element: <ProtectedRoute roles={["ADMIN"]}><AdminComentariosPendientes /></ProtectedRoute> },
     { path: "/comentariosAlertasNoPublicos", element: <ProtectedRoute roles={["ADMIN"]}><ComentariosAlertasPendientes /></ProtectedRoute> },
